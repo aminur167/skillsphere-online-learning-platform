@@ -2,6 +2,13 @@
 
 SkillSphere is a modern online learning platform built with Next.js, React, Tailwind CSS, and DaisyUI. It helps learners explore skill-based courses, view protected course details, register or login, and manage their profile from a clean responsive interface.
 
+
+## Preview
+
+![skillsphere-online-learning-platform Preview](./docs/preview.png)
+
+> **Live Demo:** [https://skillsphere-online-learning-platfor-dusky.vercel.app/](https://skillsphere-online-learning-platfor-dusky.vercel.app/)
+
 ## Live Site
 
 Deployment link will be added after hosting on Vercel.
